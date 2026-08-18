@@ -1,0 +1,25 @@
+{
+  "name": "tokportal",
+  "description": "TokPortal plugins for Claude Code — real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers, exposed as an MCP server plus agent skills.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "TokPortal",
+    "email": "dev@tokportal.com",
+    "url": "https://github.com/tokportal"
+  },
+  "plugins": [
+    {
+      "name": "tokportal",
+      "source": "./plugins/tokportal",
+      "description": "TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review. Adds the TokPortal MCP server (91 tokportal_* tools), 5 skills and a /tokportal-status command.",
+      "version": "1.0.0",
+      "author": { "name": "TokPortal", "email": "dev@tokportal.com", "url": "https://tokportal.com" },
+      "homepage": "https://developers.tokportal.com/mcp",
+      "repository": "https://github.com/tokportal/claude-plugin",
+      "license": "MIT",
+      "keywords": ["mcp", "tiktok", "instagram", "youtube", "social-media", "ai-agents", "tokportal", "skills"],
+      "category": "productivity",
+      "tags": ["mcp", "tiktok", "instagram", "youtube", "social-media", "ai-agents"]
+    }
+  ]
+}

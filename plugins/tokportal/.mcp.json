@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tokportal": {
+      "type": "http",
+      "url": "https://app.tokportal.com/api/ext/mcp"
+    }
+  }
+}
