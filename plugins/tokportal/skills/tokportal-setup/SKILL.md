@@ -1,6 +1,6 @@
 ---
 name: tokportal-setup
-description: Connect the TokPortal MCP server (real TikTok, Instagram and YouTube accounts operated by human account managers, exposed as 91 tokportal_* tools) to Claude Code, Claude.ai, Cursor, VS Code, Codex, Gemini CLI, Windsurf, Cline, Goose, Zed, OpenClaw or any stdio host, obtain an API key, verify the connection with tokportal_get_current_user, and read credit costs and balance before any paid action. Use when the user asks to install, connect, authenticate, test or troubleshoot TokPortal in an AI agent host.
+description: Connect the TokPortal MCP server (TikTok and Instagram accounts operated by human managers) to Claude Code, Claude.ai, Cursor, VS Code, Codex, Gemini CLI, Windsurf, Cline, Goose, Zed, OpenClaw or any stdio host, obtain an API key, verify the connection with tokportal_get_current_user, and read credit costs and balance before any paid action. Use when the user asks to install, connect, authenticate, test or troubleshoot TokPortal in an AI agent host.
 metadata:
   author: TokPortal
   version: "1.0.0"
@@ -9,9 +9,9 @@ metadata:
 
 # TokPortal setup
 
-TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review.
+Schedule posts and track results on TikTok and Instagram accounts operated by human managers.
 
-Two transports, same 91 `tokportal_*` tools:
+Two transports, shared `tokportal_*` tools:
 
 | Transport | Endpoint / package | Auth |
 | --- | --- | --- |
