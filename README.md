@@ -4,11 +4,11 @@
 
 # TokPortal plugin for Claude Code
 
-> TokPortal is the managed social infrastructure API: real TikTok, Instagram and YouTube accounts created, warmed and operated by human account managers in 16+ countries — exposed as a REST API and an MCP server. No OAuth per account, no 25-posts/day cap, no app review.
+> Schedule posts and track results on TikTok and Instagram accounts operated by human managers. [MCP manifest](https://github.com/tokportal/tokportal-mcp/blob/main/server.json).
 
 This repository is a Claude Code **plugin marketplace** with one plugin, `tokportal`, that bundles:
 
-- the remote **TokPortal MCP server** (`https://app.tokportal.com/api/ext/mcp`, Streamable HTTP, OAuth 2.1 sign-in via `/mcp`; also accepts `Authorization: Bearer sk_...`) — 91 `tokportal_*` tools for bundles, videos, uploads, warming, analytics, bans, webhooks and comments;
+- the remote **TokPortal MCP server** (`https://app.tokportal.com/api/ext/mcp`, Streamable HTTP, OAuth 2.1 sign-in via `/mcp`; also accepts `Authorization: Bearer sk_...`) — `tokportal_*` tools for bundles, videos, uploads, warming, analytics, bans, webhooks and comments;
 - five **skills**: `tokportal-setup`, `tokportal-launch-network`, `tokportal-post-videos-at-scale`, `tokportal-warm-accounts`, `tokportal-monitor-and-bans` (same content as [tokportal/skills](https://github.com/tokportal/skills));
 - a **`/tokportal-status`** command (read-only health check: connection, credits, costs, bundles, open ban cases, webhooks).
 

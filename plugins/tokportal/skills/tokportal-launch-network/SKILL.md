@@ -19,7 +19,7 @@ One **bundle** = one account (new or existing) + optional video slots, in one pl
 
 ## 1. Collect the order
 
-Ask for or infer: platform (`tiktok` | `instagram`; YouTube via `tokportal_list_platforms` if listed), country, number of accounts, videos per account (0 allowed), edits per account (≤ videos), warming (recommended: `advanced_warming_terms_count` 3-30 in multiples of 3, or explicit terms), `title` / `external_ref` for correlation, `auto_finalize_videos` (default true).
+Ask for or infer: platform (`tiktok` | `instagram`; confirm availability with `tokportal_list_platforms`), country, number of accounts, videos per account (0 allowed), edits per account (≤ videos), warming (recommended: `advanced_warming_terms_count` 3-30 in multiples of 3, or explicit terms), `title` / `external_ref` for correlation, `auto_finalize_videos` (default true).
 
 Validate inputs against reference data:
 1. `tokportal_list_platforms`.
