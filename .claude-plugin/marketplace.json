@@ -1,7 +1,7 @@
 {
   "name": "tokportal",
   "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "owner": {
     "name": "TokPortal",
     "email": "dev@tokportal.com",
@@ -12,7 +12,7 @@
       "name": "tokportal",
       "source": "./plugins/tokportal",
       "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "author": { "name": "TokPortal", "email": "dev@tokportal.com", "url": "https://tokportal.com" },
       "homepage": "https://developers.tokportal.com/mcp",
       "repository": "https://github.com/tokportal/claude-plugin",

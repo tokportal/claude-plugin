@@ -1,7 +1,7 @@
 {
   "name": "tokportal",
   "displayName": "TokPortal",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Schedule posts and track results on TikTok and Instagram accounts operated by human managers.",
   "author": {
     "name": "TokPortal",
@@ -9,6 +9,7 @@
     "url": "https://tokportal.com"
   },
   "homepage": "https://developers.tokportal.com/mcp",
+  "privacyPolicyUrl": "https://www.tokportal.com/privacy-policy",
   "repository": "https://github.com/tokportal/claude-plugin",
   "license": "MIT",
   "keywords": ["mcp", "tiktok", "instagram", "social-media", "ai-agents", "tokportal", "skills"]
